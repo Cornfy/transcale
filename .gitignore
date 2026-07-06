@@ -1,0 +1,38 @@
+# ==============================================================================
+# Git 忽略规则配置 (Transformer Upscale Pipeline)
+# ==============================================================================
+
+# Python 编译缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 虚拟环境 (uv 自动构建，包含平台相关的二进制依赖，严禁上传)
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 大型神经网络权重资产 (.pth 权重体积通常在 60M~200MB 之间，应由 download_models.sh 动态拉取)
+.pth_models/
+.pth_models_tmp/
+
+# 用户本地私有数据 (避免意外泄露或上传大量临时图片)
+Input/
+Optimized/
+
+# 操作系统临时文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 常见编辑器与 IDE 专属临时目录
+.vscode/
+.idea/
+*.swp
+*.swo
